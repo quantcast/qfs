@@ -104,6 +104,11 @@
   and fails on HTTP errors when fetching that tarball.
 - Apache RAT is 0.18. `sorttable.js` is listed in `.ratignore`.
 - The Debian 11 build is removed. Debian 11 is end of life.
+- The i386 Ubuntu 18.04 build runs on the `ubuntu-24.04` GitHub host instead
+  of `ubuntu-latest`. On `ubuntu-26.04` hosts, `useradd` in the 32-bit
+  container fails with "Cannot open audit interface - aborting."
+- GitHub Actions use `actions/checkout@v7`, which runs on Node.js 24, instead
+  of `v2`, which triggered the Node.js deprecation warning.
 
 ## Platform and Dependency Updates
 
