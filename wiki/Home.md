@@ -43,7 +43,7 @@ This allows for a few things:
 If you would like to make a change to the wiki, please submit a pull request and
 we will be happy to accept it!
 
-![Quantcast](//pixel.quantserve.com/pixel/p-9fYuixa7g_Hm2.gif?labels=opensource.qfs.wiki)
+![Quantcast](https://pixel.quantserve.com/pixel/p-9fYuixa7g_Hm2.gif?labels=opensource.qfs.wiki)
 
 [group]: http://groups.google.com/group/qfs-devel
 [jira]: https://quantcast.atlassian.net

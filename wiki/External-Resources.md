@@ -8,3 +8,5 @@ like to see a link to your work as well.
 
 * [QFS on the ODROID XU4 Cluster](http://diybigdata.net/2016/07/quantcast-file-system-and-spark-on-odroid-cluster/)
 * [Notes on QFS design in Chinese](http://blog.csdn.net/lpstudy/article/details/51457250)
+* [Running Spark with QFS on a Docker Swarm](https://diybigdata.net/2019/10/running-spark-with-qfs-on-docker-swarm/)
+
